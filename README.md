@@ -1,5 +1,11 @@
 # Interactive Circle of Fifths
 
+**[▶ Try it live: https://sandymusiclab.com/tools/circle-of-fifths/](https://sandymusiclab.com/tools/circle-of-fifths/)**
+
+[![License](https://img.shields.io/github/license/davidsandyofficial/circle-of-fifths)](LICENSE) [![Live demo](https://img.shields.io/badge/demo-try%20live-brightgreen)](https://sandymusiclab.com/tools/circle-of-fifths/)
+
+Part of [Sandy Music Lab](https://sandymusiclab.com/).
+
 A free, open-source interactive circle of fifths with key signatures, diatonic chords, guitar chord shapes, a capo helper and a key signature quiz. One HTML file, no build step.
 
 **Live version: [https://sandymusiclab.com/tools/circle-of-fifths/](https://sandymusiclab.com/tools/circle-of-fifths/)**
@@ -60,3 +66,8 @@ MIT. See [LICENSE](LICENSE). If you use it on a public page, a credit link is ap
 ---
 
 Made by [Sandy Music Lab](https://sandymusiclab.com). More free tools for guitarists and musicians: [sandymusiclab.com/tools](https://sandymusiclab.com/tools/).
+
+## More from David Sandy
+
+- [Sandy Music Lab](https://sandymusiclab.com/): guitar lessons, music resources and free tools
+- [David Sandy Official](https://davidsandyofficial.com/): free browser games and business tools
