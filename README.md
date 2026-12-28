@@ -59,6 +59,14 @@ You can embed the live version in an iframe. It is free, with no sign-up:
 
 Bug reports and pull requests are welcome. Please open an issue first for bigger changes.
 
+## Attribution & Embedding
+
+If you host, fork, or embed this tool, please keep the visible attribution link to the original live page on my site. When you embed it in an iframe, add this credit below the iframe:
+
+```html
+<p><a href="https://sandymusiclab.com/tools/circle-of-fifths/">Interactive Circle of Fifths</a> by David Sandy, originally published on <a href="https://sandymusiclab.com/">sandymusiclab.com</a>.</p>
+```
+
 ## License
 
 MIT. See [LICENSE](LICENSE). If you use it on a public page, a credit link is appreciated.
